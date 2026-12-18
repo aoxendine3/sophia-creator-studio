@@ -121,7 +121,7 @@ jobs:
           paste your licence key in **Settings → Licence** (buy one at https://aoxendine3.github.io/sophia-creator-studio/#get).
 
           These builds are not yet signed with an Apple Developer ID or a Windows code-signing
-          certificate. On macOS, the first time: right-click **Sophia Creator Studio** in Applications,
+          certificate. On macOS, the first time: right-click **Lampwise Creator Studio** in Applications,
           choose **Open**, then **Open** again. On Windows, if SmartScreen appears: **More info**,
           then **Run anyway**.
 
@@ -129,6 +129,6 @@ jobs:
           NOTES
           sed -i 's/^          //' notes.md
           gh release create "$TAG" "$dmg" "$exe" SHA256SUMS.txt \
-            --target main --title "Sophia Creator Studio $V" --notes-file notes.md --latest
+            --target main --title "Lampwise Creator Studio $V" --notes-file notes.md --latest
       - name: Remove the hand-off branch
         run: git push origin --delete "$GITHUB_REF_NAME"

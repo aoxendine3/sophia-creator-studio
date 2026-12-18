@@ -36,7 +36,7 @@ const SOPHIA_FULFILMENT = {
       if (res.status === 200) {
         const data = await res.json();
         const ok = (k) => typeof k === "string" && /^SL1\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/.test(k);
-        const list = (Array.isArray(data.licences) && data.licences.length ? data.licences : [{ name: "Sophia Creator Studio", licence: data.licence }])
+        const list = (Array.isArray(data.licences) && data.licences.length ? data.licences : [{ name: "Lampwise Creator Studio", licence: data.licence }])
           .filter((l) => ok(l.licence));
         if (list.length) {
           show(list);

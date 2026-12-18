@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="What Lampwise Creator Studio keeps on your computer, and every case where it uses the internet.">
+  <title>Privacy · Lampwise Creator Studio</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="28" height="28"> Lampwise Creator Studio</a>
+  </header>
+
+  <main class="wrap doc">
+    <p class="kicker">Privacy</p>
+    <h1 class="display">Your photos never leave your computer.</h1>
+    <p class="lede">Creator Studio has no accounts, no tracking and no analytics. Here is what it keeps, where, and the short list of times it uses the internet.</p>
+
+    <h2>What stays on your computer</h2>
+    <ul>
+      <li>Your photos, music, brand voice notes, drafts, scripts and finished videos.</li>
+      <li>Your licence key and the date your trial started. Keys are checked on your computer; no server is contacted to activate them.</li>
+      <li>Any cloud keys you add.</li>
+    </ul>
+    <p>It's all kept in one folder: <code>~/Library/Application Support/SophiaCreatorStudio</code> on a Mac, <code>%APPDATA%\SophiaCreatorStudio</code> on Windows. The app listens on your own computer only.</p>
+
+    <h2>When the app uses the internet</h2>
+    <table>
+      <tr><th>When</th><th>What is sent, and to whom</th></tr>
+      <tr><td>The first video needs a voice</td><td>A download request to GitHub for the Kokoro voice model files. They are checked against published checksums before use.</td></tr>
+      <tr><td>You download a writing model</td><td>Ollama fetches it from the Ollama model library.</td></tr>
+      <tr><td>You turn on a cloud model and use it</td><td>The text of that request goes to the provider you chose, under their privacy policy. Off unless you turn it on. Photos and videos are never sent.</td></tr>
+    </table>
+
+    <h2>Buying a licence</h2>
+    <p>Payments are handled by Stripe on its own checkout page. Creator Studio never sees your card. The licence service receives your purchase details from Stripe so it can show your licence key on the thank-you page; it keeps a fingerprint (SHA-256) of your email address, not the address itself. Stripe's own privacy policy covers the payment.</p>
+
+    <h2>Questions</h2>
+    <p>Open an issue on <a href="https://github.com/aoxendine3/sophia-creator-studio/issues">GitHub</a>, or reply to your purchase receipt for anything about a payment.</p>
+
+    <p class="mute">Privacy notice version 2026-12-18.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 Anthony Oxendine. All rights reserved.</span>
+    <span class="mute foot-links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refunds.html">Refunds</a></span>
+  </footer>
+</body>
+</html>
