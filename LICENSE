@@ -1,0 +1,17 @@
+Copyright (c) 2026 Anthony Oxendine (XORAS Systems). All rights reserved.
+
+Lampwise Creator Studio is proprietary software. This repository is its public page: the
+website in `site/`, release notes, and links to official installers.
+
+You may view this repository and its website, link to them, and download the
+official installers to use under the product's terms of use.
+
+You may not copy, modify, redistribute, sublicense or sell the website, the
+installers or any other contents of this repository, in whole or in part,
+except where a file states a different licence or where the law allows it.
+
+The application bundles FFmpeg (LGPL) and runs eSpeak NG (GPL) as a separate
+program; their licences and source locations ship in the app's bin/licenses
+folder and are not changed by this notice.
+
+For licensing questions, open an issue in this repository.
