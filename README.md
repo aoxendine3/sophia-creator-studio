@@ -12,3 +12,7 @@ This public repository holds the website (`site/`) and the installers (Releases)
 source is private. Lampwise Creator Studio is proprietary software; all rights reserved. It includes
 FFmpeg (LGPL) and runs eSpeak NG (GPL) as a separate program; their licences and source locations
 ship in the app's `bin/licenses` folder.
+
+## Licensing
+
+Lampwise Creator Studio is proprietary software; all rights reserved. See [`LICENSE`](LICENSE). Bundled open-source components keep their own licences (listed in the app's `bin/licenses` folder).
